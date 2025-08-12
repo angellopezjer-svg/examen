@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista Desordenada</title>
+</head>
+<body>
+    <h1>Periféricos de una Computadora</h1>
+    <ul>
+        <li>Teclado</li>
+        <li>Ratón</li>
+        <li>Pantalla</li>
+        <li>Altavoces</li>
+        <li>Impresora</li>
+    </ul>
+    <p><a href="textos.html">Ir a Página de Textos</a></p>
+</body>
+</html>

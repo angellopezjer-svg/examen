@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Partes de una Computadora</title>
+</head>
+<body>
+    <h1>Partes de una Computadora</h1>
+
+    <h2>Procesador</h2>
+    <p>El procesador realiza operaciones y procesa datos a gran velocidad.</p>
+
+    <h2>Memoria RAM</h2>
+    <p>Almacena datos temporales que la computadora necesita rápidamente.</p>
+
+    <h2>Disco Duro</h2>
+    <p>Guarda archivos, programas y el sistema operativo de la computadora.</p>
+
+    <h2>Placa Base</h2>
+    <p>Conecta y permite la comunicación entre todos los componentes.</p>
+
+    <h2>Fuente de Poder</h2>
+    <p>Provee la energía necesaria para el funcionamiento de la computadora.</p>
+
+    <p><a href="lista-ordenada.html">Ir a Lista Ordenada</a></p>
+</body>
+</html>
